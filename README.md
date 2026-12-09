@@ -1,29 +1,32 @@
 # ⏱️ Digital Clock
 
-<h1 align="center">
-    <img src="src/github/clock-gitgub.gif" height="50%">
-</h1>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+<p align="center">
+  <img src="src/github/clock-gitgub.gif" alt="Relógio digital" width="60%">
+</p>
 
 ## 🔖 Sobre
 
-O projeto **Digital Clock** é um relogio desenvolvido em JavaScript.
+Relógio digital que mostra a hora atual em tempo real, atualizado a cada segundo com JavaScript puro.
 
-
-## 🚀 Tecnologias utilizadas
-
-O projeto foi desenvolvido utilizando as seguintes tecnologias
-
-- [CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
-- [HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
-- [JavaScript](https://www.javascript.com/)
-
-## 🗂 Como baixar e iniciar o projeto
+## ▶️ Como executar
 
 ```bash
-
-    # Clonar o repositório
-    $ git clone https://github.com/miliotte/clock
-
+git clone https://github.com/Miliotte/clock.git
 ```
 
-Desenvolvido por👻: [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte-cruz-a430a0166/)
+Depois, abra `src/page/digitalClock.html` no navegador. Não precisa instalar nada.
+
+## 📂 Estrutura
+
+```text
+src
+ ├── page/digitalClock.html
+ ├── script/script.js
+ └── styles/style.css
+```
+
+---
+
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
